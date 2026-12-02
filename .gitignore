@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data, checkpoints and outputs
+data/
+models/*
+!models/.gitkeep
+checkpoint/
+result/*
+!result/.gitkeep
+*.pth
+*.pt
+*.log

@@ -1,0 +1,29 @@
+# PyTorch and torchvision: install the build that matches your CUDA version first
+torch
+torchvision
+torch_geometric
+
+# Semantic-SAM
+timm==0.4.12
+transformers
+fvcore
+omegaconf
+kornia
+einops
+pycocotools
+# also needed: detectron2 (see README)
+
+# Concept discovery, TCAV and plotting
+adversarial-robustness-toolbox  # imported by hni_sam/ace/gradcam_pytorch.py
+numpy
+scipy
+scikit-learn
+scikit-image
+opencv-python
+Pillow
+matplotlib
+tqdm
+pyyaml
+six
+protobuf
+tensorflow  # only used by hni_sam/tcav for file I/O and logging; the CPU build is enough
